@@ -1,18 +1,19 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Política de Privacidad | MAYEL HOME — Real Estate · Mallorca</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de privacidad · MAYEL HOME</title>
   <style>
     :root {
-      --primary: #1a2634;
-      --accent: #b89552;
-      --bg: #f8f9fa;
-      --card-bg: #ffffff;
-      --text: #2d3748;
-      --muted: #64748b;
-      --border: #e2e8f0;
+      --azul-noche: #102746;
+      --ciruela: #695477;
+      --lavanda: #F2EEF5;
+      --blanco: #FFFFFF;
+      --borde-suave: #E0D8E8;
+      --borde-caja: #D5CCE0;
+      --texto: #1E242B;
+      --texto-suave: #5A6472;
     }
 
     * {
@@ -21,188 +22,287 @@
       padding: 0;
     }
 
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      font-size: 16px;
-      padding: 2rem 1rem;
+    html {
+      scroll-behavior: smooth;
     }
 
-    .container {
+    body {
+      font-family: 'Calibri', 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--blanco);
+      color: var(--texto);
+      line-height: 1.62;
+      font-size: 15.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Encabezado superior con logotipo sin eslogan y línea divisoria fina */
+    .site-header {
+      background-color: var(--blanco);
+      border-bottom: 1px solid var(--borde-suave);
+      padding: 20px 24px 16px;
+    }
+
+    .header-inner {
       max-width: 860px;
       margin: 0 auto;
-      background: var(--card-bg);
-      border-radius: 10px;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
-      border: 1px solid var(--border);
-      overflow: hidden;
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
     }
 
-    header {
-      background-color: var(--primary);
-      color: #ffffff;
-      padding: 3rem 2.5rem;
-      text-align: center;
-      border-bottom: 4px solid var(--accent);
+    .brand-logo {
+      height: 54px;
+      width: auto;
+      display: block;
     }
 
-    header h1 {
+    /* Contenedor principal tipo documento A4 limpio */
+    .document-container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 36px 24px 56px;
+      background-color: var(--blanco);
+    }
+
+    /* Título principal en azul noche */
+    .doc-title-block {
+      border-bottom: 2px solid var(--azul-noche);
+      padding-bottom: 14px;
+      margin-bottom: 22px;
+    }
+
+    .doc-title {
+      color: var(--azul-noche);
       font-size: 2rem;
       font-weight: 700;
-      letter-spacing: 0.03em;
-      margin-bottom: 0.4rem;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
     }
 
-    header .brand {
-      font-size: 0.95rem;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--accent);
+    .doc-subtitle {
+      color: var(--ciruela);
+      font-size: 1.05rem;
       font-weight: 600;
+      margin-top: 6px;
     }
 
-    main {
-      padding: 2.5rem;
+    /* Tarjeta destacada en azul noche + lavanda (estilo bloque de condiciones/honorarios) */
+    .highlight-card {
+      border: 1px solid var(--azul-noche);
+      border-radius: 4px;
+      overflow: hidden;
+      margin: 14px 0 24px;
+      background-color: var(--lavanda);
     }
 
+    .highlight-card-header {
+      background-color: var(--azul-noche);
+      color: var(--blanco);
+      font-weight: 700;
+      font-size: 0.96rem;
+      padding: 10px 16px;
+      border-bottom: 2px solid var(--ciruela);
+    }
+
+    .highlight-card-body {
+      padding: 14px 18px;
+      border-left: 4px solid var(--ciruela);
+    }
+
+    /* Cajas lavanda suave con acento lateral ciruela */
+    .lavender-box {
+      background-color: var(--lavanda);
+      border: 1px solid var(--borde-caja);
+      border-left: 4px solid var(--ciruela);
+      border-radius: 3px;
+      padding: 14px 18px;
+      margin: 12px 0 18px;
+    }
+
+    /* Encabezados de apartados en ciruela con línea divisoria fina */
     section {
-      margin-bottom: 2.2rem;
+      margin-top: 26px;
     }
 
     h2 {
-      color: var(--primary);
-      font-size: 1.3rem;
+      color: var(--ciruela);
+      font-size: 1.18rem;
       font-weight: 700;
-      margin-bottom: 0.9rem;
-      padding-bottom: 0.4rem;
-      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--borde-suave);
     }
 
     h3 {
-      color: var(--primary);
-      font-size: 1.05rem;
-      font-weight: 600;
-      margin-top: 1.2rem;
-      margin-bottom: 0.4rem;
+      color: var(--azul-noche);
+      font-size: 1.02rem;
+      font-weight: 700;
+      margin-top: 16px;
+      margin-bottom: 6px;
     }
 
     p {
-      margin-bottom: 0.85rem;
+      margin-bottom: 11px;
     }
 
-    ul {
-      margin: 0.5rem 0 1rem 1.5rem;
-    }
-
-    li {
-      margin-bottom: 0.45rem;
-    }
-
-    .info-box {
-      background-color: #f8fafc;
-      border-left: 4px solid var(--accent);
-      padding: 1.1rem 1.4rem;
-      border-radius: 0 6px 6px 0;
-      margin: 1rem 0;
-    }
-
-    .info-box ul {
-      margin: 0;
-      list-style: none;
-    }
-
-    .info-box li {
-      margin-bottom: 0.35rem;
-    }
-
-    .info-box li:last-child {
+    p:last-child {
       margin-bottom: 0;
     }
 
+    /* Listas estilizadas */
+    ul.styled-list {
+      list-style: none;
+      margin: 8px 0 14px;
+      padding: 0;
+    }
+
+    ul.styled-list li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 7px;
+    }
+
+    ul.styled-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    ul.styled-list li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--ciruela);
+      font-size: 0.95rem;
+      line-height: 1.55;
+    }
+
+    .base-juridica {
+      display: inline-block;
+      margin-top: 2px;
+      padding: 5px 11px;
+      background-color: var(--lavanda);
+      border-left: 3px solid var(--ciruela);
+      color: var(--azul-noche);
+      font-size: 0.93rem;
+      font-weight: 600;
+      border-radius: 2px;
+    }
+
     a {
-      color: #1e40af;
-      text-decoration: none;
-      word-break: break-word;
+      color: var(--azul-noche);
+      text-decoration: underline;
+      text-decoration-color: var(--ciruela);
+      text-underline-offset: 2px;
     }
 
     a:hover {
-      text-decoration: underline;
+      color: var(--ciruela);
     }
 
-    footer {
-      background-color: #f1f5f9;
-      padding: 1.8rem 2.5rem;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      font-size: 0.9rem;
-      color: var(--muted);
+    /* Pie del documento */
+    .doc-footer {
+      margin-top: 38px;
+      padding-top: 16px;
+      border-top: 1px solid var(--borde-suave);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.88rem;
+      color: var(--texto-suave);
     }
 
-    footer p {
-      margin-bottom: 0.25rem;
+    .doc-footer strong {
+      color: var(--azul-noche);
     }
 
-    footer .brand-footer {
-      font-weight: 600;
-      color: var(--primary);
-    }
-
-    @media (max-width: 640px) {
+    /* Optimización para impresión en blanco */
+    @media print {
       body {
-        padding: 1rem 0.5rem;
+        background: #FFFFFF;
+        font-size: 11pt;
       }
-      header {
-        padding: 2rem 1.25rem;
+      .site-header {
+        padding: 0 0 10px;
       }
-      header h1 {
-        font-size: 1.55rem;
+      .document-container {
+        padding: 18px 0 24px;
+        max-width: 100%;
       }
-      main {
-        padding: 1.5rem 1.25rem;
+      section {
+        break-inside: avoid-page;
       }
-      footer {
-        padding: 1.5rem 1.25rem;
+      .highlight-card, .lavender-box {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .header-inner {
+        justify-content: center;
+      }
+      .brand-logo {
+        height: 46px;
+      }
+      .doc-title {
+        font-size: 1.6rem;
+      }
+      .document-container {
+        padding: 24px 16px 40px;
       }
     }
   </style>
 </head>
 <body>
-  <div class="container">
-    <header>
-      <h1>POLÍTICA DE PRIVACIDAD</h1>
-      <div class="brand">MAYEL HOME | Real Estate · Mallorca</div>
-    </header>
 
-    <main>
-      <section id="introduccion">
-        <h2>1. Introducción</h2>
-        <p>En MAYEL HOME respetamos la privacidad de nuestros clientes, usuarios y colaboradores y nos comprometemos a tratar sus datos personales de forma lícita, leal, transparente y segura.</p>
-        <p>La presente Política de Privacidad tiene por objeto informar sobre el tratamiento de los datos personales obtenidos en el desarrollo de nuestra actividad de intermediación inmobiliaria, así como a través de nuestros canales de comunicación, formularios, páginas web y demás servicios.</p>
-        <p>El tratamiento de los datos personales se realiza de conformidad con el Reglamento (UE) 2016/679, General de Protección de Datos (RGPD), la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD), y demás normativa aplicable.</p>
-      </section>
+  <header class="site-header">
+    <div class="header-inner">
+      <img src="data:image/png;base64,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lJnvX716bW53t23943d/e/6S2Re+3KdPn6Z0G5vTp0+X06ZNy+tM2X+6+76nf3v/ww8jY0AOXXr5FTh3zrl/i2aG/lBfX8+hUIh++ctfqsrKyvg3vnFz66OPPHnVjh17EAmHpN9B2R3Qt++511537Z3bD3T8nIg6fZ6H76E1f/e738n/+e3371j51vpB67ftcKJRbW7fsZsfmH9395f++U189nOf+WkkM2cREblpa7cNQD0A3g4aQRCClcY67u62h765+d76hs2/fu7p568bXTS2qGffnF+Xl5fzVVddpY+hM99/i/R8W1tT+uJbbvvB55989nl99syJ+Kfvfdv91JUXfxVAbVVVlbZtm6urq81Ro0ZRZWUl0t0qEolET40d7/54r8t+998a12P/h3sP399y7/9h4d0Owhn9++X0fX7B86/84+57P11btxcD+meJC84eY195+cX/B4AqKyvlP9491wPAiYmJe/fs2ZPR6/u98t+O29D1w/r6erOgoIDGjx9Pe/fubfR1l880U0RklJSUyLfeessEgMceeyxUUFBw29SpU9cBaE05rvHHP/x91qJFi+75+f88iZ5qU5mW974p/097v4kGAKdO7V9XUFh0a239hju+e+ut55W9vH7RsuXL/nz+eTO/1NzcHJ0yZUoHAEQiEe6V/3Daz5M4zQQhEon0e/655b9ZUbtyxoa6XXBdrgEgp02b2Oeqq69a1r9///J06fL70f1P/7B+z73bQbjh5u9j89b9K5esXPN/b659w83LzbE/et38wR+57vrfE1ETM5s9e14D5/3z2d977722u6P9m2+8+cY3V2/Y0OeqORfm20k7U3o6Q93617sXPfDQw7du3boT7e0p93TTQ+89U1JS4j6x4Nm3br7lS19/9qXlm1o7Hdf7Z6824W/6/v1y+bLzpxT1HzzwW6MHFd21a9eu8JgxY651XbcoG7g5t1/eN1pa2j+WSCX/f0r11r5n50wbc3dFRUUyFotxSUmJ3rN7+9lPP7fiY3/5218/vG13nQ6FzG6F/iNGjxEfmP/h7UOGDPp9vKtT72nZ9z+bd9X97eHHn731g29/e+y3H3z8W5ddfmHRB+Z95L/D4XB9ZWUl9+3b13322cV3LFy0+L/WblgPz954F1+l/sP06dOX98776h0h2rp9z3/U1O+4a8+e/SInJ4O279iD7du2eQ1+4c3p8vJy8+GHH97d1taWuWHjhpu+993vfrJ27UZ9/XUzjdmXXfD/IpHYw8xsVFdX+15E1NzcLBYvXvz7F19d8o3lS5e1hEJhBEOZKCgsej4ajT7MzO2xWEwlEgmjvr6+88iR7oLmpq5B1avX/H+btzT8+M11b7jPP78C4XAIoZC2b9+y9cF9+/d/9/vfuWnT9Okz7i0oKChLRz6PHDli/b78j//x2BPPf2z5suXt2ZkZxojhA2/93I1f+G3/goLV79nL1+1+1+h2EN6B0125cvWHXn/tjf+tXrnmN3v3N6G3T06+r6SkxD1T958lJSU6nXZ19uzZ4y4h9vC9n49gW7179x4AoA3AxVOnTr0pGAze/P2bf/3M3//+d8+56a6+aT+f1nA+c+v3+xO9fD34X776k65/PfTgvK379+n2RMoO2iZ3J8X8+fPFv//7v/Obb76582y9c9r75bR/c3qW+k3/4/59W4fWrl1876233nrrli1b7FmzZs2vr6+3mpubI+PGjXMyMjLY/zL98y/rL8nLy29/4403fnP/Aw/+8Cvf+r9r7vjL/5rJ9iS9169L3W/f+3j+3+8u/8Fjj90zZ/f+fZ052X310e6rR8e8l6/5dC2e+Z3f/21v3749o4tffO3iHz/78hU79xx4+k8//278uZdfv3z/3r3X5+Xlfby0tLS+qKgI7/Z9w0eMsAGk9u/ff+mLL700r7Kq+rHde/b/5779+0y7u0W++OIKy/J0h28p878mN2Z15O7b03X/uAnDPx4bG/vT7l07N3zrW9/6x/jx48s72jts699//Y19H/jQ3P/++rdu+sT99z6Y91pN7e69+/YdWb5qVce8efM2zZkzJ37w4EG+5557/n7uubNu+Z+f/c+/79i9/3cLF71y59/+cX9mU2M3hK/W0g3f1E/f9+s5l19xySdv+e031u7evXvb//7v/2YUFxfb48eP//V7H/rwF//w68f+445f3fGtl19+eWhXZ7ubz3l+J7h9995//8p3fvq5P939l6lN7V1uP4bO6t4m2a6C86c7/vz9+x9+4M4HH3y4/Zprrlk8YMCAv3R1dWWaZ51z2+hx4+8eP348+uXlYdyE8Xjq8YfNJUuWpNL36w7d66I9aO2A+R1s3+92EHoS06k41d3c/I3nX3z1lRdeXpG1a387M4wQ5cU6M/rA0d7rX+8aZ+8M522+6+l+955Yur1p/4V8a+h7a32qM9mF7bt6P7O5qU1/++tfW3/oV//7+XWrX/88gB+d6h/2N4M/yF82b1dVVVXX1tbaJSUliR07dsQBpB2E9wN0L+aX9P5v/+m73/0l4747N332c58774tf/OJ78+bNc2pra7s2bdok6+vrhW3bZ84gS7+374v3/J9c9fW/f6W+vn52a2ur1ND+j+P3oL8/v9cP9sC7+r4586aM22677W/Dhw9/+tlnn81744038vfu3Tvhrrvu+s1PfvrTS2bMmBF9p/cNHjx484MPPnh1eXk5bdy4URQUFBjLli27sLa29p+bN29u7O7uvnb9+vX7nn/++X0LFy68f//+/bf0799/Q1FRUXH6+Z/3s2mPPvfc0g89+8KLX/nIxz7622uvvfZ/y8vLrT/96U/f/vWvf/1IQUHBq7fddlv/8PDwm2bPnn3FggUL/mPFihW169at2zR27NgvZWRk4I9//CPX1dUd+OEPf7jgjjvu+PqVV1658Jvf/Oa1S5YsWffyyy/f9vjjj/9h5MiRq3Nyct5YtmzZ4y+//PKXtm7duurGG2+8s7q6+uzq6urI2LFjr4hEIv0efPBBuH3Q9/e673fd+5u1v/3tby2fz//j559/fsBzzz0Xuvrqq99qbW11li5dGn3ooYe+sHz58p80Nzc/UllZ2XjxxRfXHzt2jJ977rk7H3300d/v27ev5O67754fCoXk5MmT6fbbb/+T1Wr9+qWXXvq/733ve7+wc+dO/elPf3rWgw8+uP+OO+7Qzz777N/r6ur+57HHHvvJZZdd9uRdd921s7Ky0h0/fvxrCxYs+MjGjRvl7NmzD/l6j76nP770iN298v8c9O9/5f7z/w14H15/212/W7lyzcc//emvZLe3d+lAIEh2d8sJ3e+O++l3d5r+fN39x76+5w4+vP/y/Z1+b578r6W/X1P/4q/+/D/jZ80+a0X04IF5lFKSd9+r548aM+Z4n72h8eP19fXy9dfWfGTjxo1f+95Pvn/r88sWp2Q6dD3yW/o4f1+n60k4Q10O9v1n1876q8+/4Pwv/vSnnx04eNAiY+6bM2cO895770W+l6mX+i8N71+0aJHYvXt3j5PQq1evU/3X/0P399b913u288aNG++bN2+em47U33rrrefOnTvXHTRoUOKcc875n//93/+d6n0jR44Un/nMZ8a99tprn966des/f/WrX/1g2LBhy+rq6gIA8NRTT6lzzjnnP9atW/ebFStWbJk5c2Z49OjRpqqqSm7ZskX/+Mc//tqMGTMe9fV3c05ODgOAZ86cOevBBx/8zKpVq+zvfOc7v/nsZz/75a1bt5Y/+uij+sEHH+y47LLL7s7JyXl169atF9x///3379+/fwYAnDt37lNXXXVV/pEjR3DhhReOrK+v//j69ev/9uyzz+5cvnz5xYWFhb/NyMiw9+zZc85DDz30y7feeuvq1tbW02+//fb/Gj9+vNm7d+8r77333q/069fv8ZUrV14/a9asl9/J31l39913f6e4uLj+z3/+8/jdu3fve/3111/+4x//uP4Tn/hEsLCw8GMLFy784gUXXPD03r17x1RVVU3+3ve+983U1NS4J5988uvXXHPNA3v27Ln197///b/26dNnT3l5OX32s58teOqppz598ODBsY8++ugvCwoKKjds2PBZACgtLTVmzpx52TvvvPOpU1rS7H6r0+1+K601JCUl9dQ3t1aVlpb2m8sS1dXVRnl5uaioqDj+6xUVFYKKiop+X17W+0g/i/cL1+v53+876K/vf4H4l5dXiyuvvFKsXbv2/uLiYp4+fbp78cUXc3l5uZg6dSq6+m33u6+6330VFRXyrrvumr937975W7ZsGbdmzRqxZ88erq2ttbKysnj69Ok8atQoGTJkyL0zZsz4xF133XWFv99f9O4D6O3b15nR2r6rZ+78l19+WfzlL3/B/PnzBQA+2X6X+4Z+yU9c0mL63H/c/qX/+c7tXx49fJhpb++kI0b00tGjR++glL6nX32q9+P39lO8/vrrxZ49e/h///d/7966deu9ixYt+v13vvOdWztb27qIiN0V2N/68Q/u+8lPfjL7/vvvFwcOHKB169bl19XVjdm3b99127dvv+vqq69+xGg06ldffdV8+OGH/zJjxoxtzz777N/nz5//3t7aZ714J4+7/l5o3nO3/e7uN/7yV9x593x857vfqXr91dcxaNCgL/t2h/427/0j3n333fLFF18UixYtohUrVtCqVavomWee4SeeeMLavHkz5eXl8aWXXoqJEyfi6quvRnp6uvvkk09m3XPPPeaWLVu4q6sL1157Lb3++ut03nnn9cx9f/rpp/s89NBD47Zt2ya3bt0q169fD7/uE4MGDTp7+fLl5ycnJzPbtm17f69zN7rRjW6G0I1udKMb3ehGN7rRjW50oxvd6EY3utGNbnSjG93oRje60Y1udKMb3ehGN7rx/wH+HzsN7i9249jZAAAAAElFTkSuQmCC" alt="MAYEL HOME · Real Estate Mallorca" class="brand-logo" />
+    </div>
+  </header>
 
-      <section id="responsable">
-        <h2>2. Responsable del tratamiento</h2>
-        <div class="info-box">
-          <ul>
-            <li>Responsable: Yolanda Tortosa Ors.</li>
-            <li>Nombre comercial: MAYEL HOME.</li>
-            <li>NIF: 43185937X.</li>
-            <li>Actividad profesional: intermediación y servicios inmobiliarios.</li>
-            <li>Domicilio profesional: Carrer Sa Bassa, 35, 07141 Marratxí, Illes Balears, España.</li>
-            <li>Teléfono: <a href="tel:+34655114626">655 114 626</a>.</li>
-            <li>Correo electrónico: <a href="mailto:yoly_smp@hotmail.com">yoly_smp@hotmail.com</a>.</li>
+  <main class="document-container">
+    <div class="doc-title-block">
+      <h1 class="doc-title">POLÍTICA DE PRIVACIDAD</h1>
+      <p class="doc-subtitle">MAYEL HOME | Real Estate · Mallorca</p>
+    </div>
+
+    <!-- 1. Introducción -->
+    <section id="introduccion">
+      <h2>1. Introducción</h2>
+      <p>En MAYEL HOME respetamos la privacidad de nuestros clientes, usuarios y colaboradores y nos comprometemos a tratar sus datos personales de forma lícita, leal, transparente y segura.</p>
+      <p>La presente Política de Privacidad tiene por objeto informar sobre el tratamiento de los datos personales obtenidos en el desarrollo de nuestra actividad de intermediación inmobiliaria, así como a través de nuestros canales de comunicación, formularios, páginas web y demás servicios.</p>
+      <p>El tratamiento de los datos personales se realiza de conformidad con el Reglamento (UE) 2016/679, General de Protección de Datos (RGPD), la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD), y demás normativa aplicable.</p>
+    </section>
+
+    <!-- 2. Responsable del tratamiento -->
+    <section id="responsable">
+      <h2>2. Responsable del tratamiento</h2>
+      <div class="highlight-card">
+        <div class="highlight-card-header">Identificación del responsable</div>
+        <div class="highlight-card-body">
+          <ul class="styled-list">
+            <li><strong>Responsable:</strong> Yolanda Tortosa Ors.</li>
+            <li><strong>Nombre comercial:</strong> MAYEL HOME.</li>
+            <li><strong>NIF:</strong> 43185937X.</li>
+            <li><strong>Actividad profesional:</strong> intermediación y servicios inmobiliarios.</li>
+            <li><strong>Domicilio profesional:</strong> Carrer Sa Bassa, 35, 07141 Marratxí, Illes Balears, España.</li>
+            <li><strong>Teléfono:</strong> 655 114 626.</li>
+            <li><strong>Correo electrónico:</strong> <a href="mailto:yoly_smp@hotmail.com">yoly_smp@hotmail.com</a>.</li>
           </ul>
+          <p>La responsable ejerce su actividad profesional como trabajadora autónoma, en nombre propio, bajo el nombre comercial MAYEL HOME.</p>
         </div>
-        <p>La responsable ejerce su actividad profesional como trabajadora autónoma, en nombre propio, bajo el nombre comercial MAYEL HOME.</p>
-      </section>
+      </div>
+    </section>
 
-      <section id="datos-tratados">
-        <h2>3. Datos personales que tratamos</h2>
-        <p>En función de la relación mantenida con MAYEL HOME y de los servicios solicitados, podremos tratar las siguientes categorías de datos:</p>
-        <ul>
+    <!-- 3. Datos personales que tratamos -->
+    <section id="datos-tratados">
+      <h2>3. Datos personales que tratamos</h2>
+      <p>En función de la relación mantenida con MAYEL HOME y de los servicios solicitados, podremos tratar las siguientes categorías de datos:</p>
+      <div class="lavender-box">
+        <ul class="styled-list">
           <li>Datos identificativos: nombre, apellidos, DNI, NIE, NIF o documento identificativo equivalente.</li>
           <li>Datos de contacto: domicilio, teléfono y correo electrónico.</li>
           <li>Datos relativos a inmuebles: dirección, titularidad, referencias registrales y catastrales, características y documentación jurídica.</li>
@@ -213,85 +313,92 @@
           <li>Fotografías, vídeos y demás material audiovisual relacionado con la comercialización de inmuebles, cuando contengan datos personales.</li>
           <li>Información necesaria para el cumplimiento de las obligaciones legales en materia de prevención del blanqueo de capitales y de la financiación del terrorismo.</li>
         </ul>
-        <p>Únicamente se solicitarán y tratarán los datos adecuados, pertinentes y necesarios para cada finalidad.</p>
-      </section>
+      </div>
+      <p>Únicamente se solicitarán y tratarán los datos adecuados, pertinentes y necesarios para cada finalidad.</p>
+    </section>
 
-      <section id="procedencia">
-        <h2>4. Procedencia de los datos</h2>
-        <p>Los datos personales podrán obtenerse:</p>
-        <ul>
-          <li>Directamente de las personas interesadas.</li>
-          <li>De propietarios, compradores, representantes o personas legitimadas para intervenir en una operación inmobiliaria.</li>
-          <li>De otros profesionales o agencias inmobiliarias que colaboren en una operación.</li>
-          <li>De registros públicos, organismos oficiales y otras fuentes legalmente accesibles.</li>
-          <li>A través de formularios, correo electrónico, llamadas telefónicas, aplicaciones de mensajería, portales inmobiliarios, redes sociales y otros canales de comunicación utilizados para solicitar nuestros servicios.</li>
-        </ul>
-        <p>Cuando los datos no hayan sido obtenidos directamente de la persona interesada, MAYEL HOME facilitará la información exigida por el artículo 14 del RGPD, salvo que resulte aplicable alguna de las excepciones legalmente previstas.</p>
-      </section>
+    <!-- 4. Procedencia de los datos -->
+    <section id="procedencia">
+      <h2>4. Procedencia de los datos</h2>
+      <p>Los datos personales podrán obtenerse:</p>
+      <ul class="styled-list">
+        <li>Directamente de las personas interesadas.</li>
+        <li>De propietarios, compradores, representantes o personas legitimadas para intervenir en una operación inmobiliaria.</li>
+        <li>De otros profesionales o agencias inmobiliarias que colaboren en una operación.</li>
+        <li>De registros públicos, organismos oficiales y otras fuentes legalmente accesibles.</li>
+        <li>A través de formularios, correo electrónico, llamadas telefónicas, aplicaciones de mensajería, portales inmobiliarios, redes sociales y otros canales de comunicación utilizados para solicitar nuestros servicios.</li>
+      </ul>
+      <p>Cuando los datos no hayan sido obtenidos directamente de la persona interesada, MAYEL HOME facilitará la información exigida por el artículo 14 del RGPD, salvo que resulte aplicable alguna de las excepciones legalmente previstas.</p>
+    </section>
 
-      <section id="finalidades">
-        <h2>5. Finalidades del tratamiento y bases jurídicas</h2>
+    <!-- 5. Finalidades del tratamiento y bases jurídicas -->
+    <section id="finalidades">
+      <h2>5. Finalidades del tratamiento y bases jurídicas</h2>
 
-        <h3>5.1. Atención de consultas y solicitudes</h3>
-        <p>Gestionar las solicitudes de información, responder a consultas y atender las necesidades inmobiliarias comunicadas por las personas interesadas.</p>
-        <p>Base jurídica: aplicación de medidas precontractuales a petición del interesado y, cuando corresponda, interés legítimo en atender las consultas recibidas.</p>
+      <h3>5.1. Atención de consultas y solicitudes</h3>
+      <p>Gestionar las solicitudes de información, responder a consultas y atender las necesidades inmobiliarias comunicadas por las personas interesadas.</p>
+      <p><span class="base-juridica">Base jurídica: aplicación de medidas precontractuales a petición del interesado y, cuando corresponda, interés legítimo en atender las consultas recibidas.</span></p>
 
-        <h3>5.2. Intermediación inmobiliaria</h3>
-        <p>Gestionar encargos de venta, búsqueda de inmuebles, visitas, ofertas de compra, negociaciones y demás actuaciones necesarias para facilitar operaciones inmobiliarias.</p>
-        <p>Base jurídica: aplicación de medidas precontractuales y ejecución de contratos.</p>
+      <h3>5.2. Intermediación inmobiliaria</h3>
+      <p>Gestionar encargos de venta, búsqueda de inmuebles, visitas, ofertas de compra, negociaciones y demás actuaciones necesarias para facilitar operaciones inmobiliarias.</p>
+      <p><span class="base-juridica">Base jurídica: aplicación de medidas precontractuales y ejecución de contratos.</span></p>
 
-        <h3>5.3. Promoción y comercialización de inmuebles</h3>
-        <p>Preparar y difundir anuncios, fotografías, vídeos, planos, visitas virtuales y demás material necesario para promocionar los inmuebles objeto de un encargo.</p>
-        <p>Base jurídica: ejecución del encargo de intermediación y, cuando resulte necesario, consentimiento de las personas afectadas.</p>
-        <p>La autorización para comercializar un inmueble no implica la autorización indiscriminada para publicar datos personales de sus propietarios, ocupantes o terceros.</p>
+      <h3>5.3. Promoción y comercialización de inmuebles</h3>
+      <p>Preparar y difundir anuncios, fotografías, vídeos, planos, visitas virtuales y demás material necesario para promocionar los inmuebles objeto de un encargo.</p>
+      <p><span class="base-juridica">Base jurídica: ejecución del encargo de intermediación y, cuando resulte necesario, consentimiento de las personas afectadas.</span></p>
+      <p>La autorización para comercializar un inmueble no implica la autorización indiscriminada para publicar datos personales de sus propietarios, ocupantes o terceros.</p>
 
-        <h3>5.4. Gestión económica y contractual</h3>
-        <p>Gestionar propuestas de compra, reservas, depósitos, pagos, devoluciones, honorarios, facturación y documentación contractual relacionada con las operaciones inmobiliarias.</p>
-        <p>Base jurídica: ejecución contractual y cumplimiento de obligaciones legales.</p>
+      <h3>5.4. Gestión económica y contractual</h3>
+      <p>Gestionar propuestas de compra, reservas, depósitos, pagos, devoluciones, honorarios, facturación y documentación contractual relacionada con las operaciones inmobiliarias.</p>
+      <p><span class="base-juridica">Base jurídica: ejecución contractual y cumplimiento de obligaciones legales.</span></p>
 
-        <h3>5.5. Cumplimiento de obligaciones legales</h3>
-        <p>Atender las obligaciones fiscales, contables, administrativas y aquellas derivadas de la normativa aplicable a la actividad inmobiliaria, incluida la Ley 10/2010, de prevención del blanqueo de capitales y de la financiación del terrorismo.</p>
-        <p>Base jurídica: cumplimiento de obligaciones legales.</p>
+      <h3>5.5. Cumplimiento de obligaciones legales</h3>
+      <p>Atender las obligaciones fiscales, contables, administrativas y aquellas derivadas de la normativa aplicable a la actividad inmobiliaria, incluida la Ley 10/2010, de prevención del blanqueo de capitales y de la financiación del terrorismo.</p>
+      <p><span class="base-juridica">Base jurídica: cumplimiento de obligaciones legales.</span></p>
 
-        <h3>5.6. Defensa de derechos e intereses legítimos</h3>
-        <p>Conservar evidencias de encargos, visitas, ofertas, comunicaciones y gestiones realizadas cuando resulte necesario para acreditar la intervención profesional, prevenir fraudes o formular, ejercer y defender reclamaciones.</p>
-        <p>Base jurídica: interés legítimo de MAYEL HOME, previa valoración de su necesidad y proporcionalidad respecto a los derechos de las personas interesadas.</p>
+      <h3>5.6. Defensa de derechos e intereses legítimos</h3>
+      <p>Conservar evidencias de encargos, visitas, ofertas, comunicaciones y gestiones realizadas cuando resulte necesario para acreditar la intervención profesional, prevenir fraudes o formular, ejercer y defender reclamaciones.</p>
+      <p><span class="base-juridica">Base jurídica: interés legítimo de MAYEL HOME, previa valoración de su necesidad y proporcionalidad respecto a los derechos de las personas interesadas.</span></p>
 
-        <h3>5.7. Comunicaciones comerciales</h3>
-        <p>Informar sobre inmuebles, oportunidades inmobiliarias, novedades y servicios de MAYEL HOME cuando exista una base jurídica válida y se cumplan los requisitos establecidos por la normativa aplicable.</p>
-        <p>Base jurídica: consentimiento del interesado o, en los supuestos legalmente permitidos, interés legítimo derivado de una relación contractual previa para servicios propios similares a los inicialmente contratados.</p>
-        <p>El interesado podrá retirar su consentimiento u oponerse al envío de comunicaciones comerciales en cualquier momento, de forma sencilla y gratuita.</p>
-      </section>
+      <h3>5.7. Comunicaciones comerciales</h3>
+      <p>Informar sobre inmuebles, oportunidades inmobiliarias, novedades y servicios de MAYEL HOME cuando exista una base jurídica válida y se cumplan los requisitos establecidos por la normativa aplicable.</p>
+      <p><span class="base-juridica">Base jurídica: consentimiento del interesado o, en los supuestos legalmente permitidos, interés legítimo derivado de una relación contractual previa para servicios propios similares a los inicialmente contratados.</span></p>
+      <p>El interesado podrá retirar su consentimiento u oponerse al envío de comunicaciones comerciales en cualquier momento, de forma sencilla y gratuita.</p>
+    </section>
 
-      <section id="obligatoriedad">
-        <h2>6. Carácter obligatorio o voluntario de los datos</h2>
-        <p>La aportación de datos personales será voluntaria, salvo cuando resulte necesaria para formalizar o ejecutar una relación contractual o para cumplir una obligación legal.</p>
-        <p>La negativa a facilitar los datos imprescindibles podrá impedir la atención de una solicitud, la realización de determinadas gestiones, la formalización de contratos o la ejecución de una operación inmobiliaria.</p>
-        <p>La negativa a recibir publicidad comercial no condicionará la prestación de los servicios inmobiliarios contratados.</p>
-      </section>
+    <!-- 6. Carácter obligatorio o voluntario de los datos -->
+    <section id="obligatoriedad">
+      <h2>6. Carácter obligatorio o voluntario de los datos</h2>
+      <p>La aportación de datos personales será voluntaria, salvo cuando resulte necesaria para formalizar o ejecutar una relación contractual o para cumplir una obligación legal.</p>
+      <p>La negativa a facilitar los datos imprescindibles podrá impedir la atención de una solicitud, la realización de determinadas gestiones, la formalización de contratos o la ejecución de una operación inmobiliaria.</p>
+      <p>La negativa a recibir publicidad comercial no condicionará la prestación de los servicios inmobiliarios contratados.</p>
+    </section>
 
-      <section id="destinatarios">
-        <h2>7. Destinatarios de los datos</h2>
-        <p>Los datos personales podrán comunicarse, cuando resulte necesario y exista una base jurídica adecuada, a:</p>
-        <ul>
-          <li>Propietarios, compradores y demás partes intervinientes en una operación inmobiliaria.</li>
-          <li>Agencias inmobiliarias y profesionales colaboradores.</li>
-          <li>Notarías y registros públicos.</li>
-          <li>Abogados, asesores fiscales, gestorías y otros profesionales intervinientes.</li>
-          <li>Entidades financieras, aseguradoras y proveedores de garantías, cuando resulte necesario para la operación.</li>
-          <li>Portales inmobiliarios y plataformas publicitarias, exclusivamente respecto a la información necesaria para la promoción del inmueble.</li>
-          <li>Administraciones públicas, organismos supervisores, autoridades judiciales y autoridades competentes, cuando exista una obligación legal.</li>
-        </ul>
-        <p>Asimismo, determinados proveedores tecnológicos, de alojamiento web, correo electrónico, almacenamiento documental, gestión informática y otros servicios podrán acceder a datos personales en el ejercicio de sus funciones.</p>
-        <p>Cuando dichos proveedores actúen como encargados del tratamiento, su intervención deberá estar sujeta a las obligaciones y garantías establecidas por el artículo 28 del RGPD.</p>
-        <p>Las comunicaciones de datos se limitarán a la información necesaria para cada finalidad.</p>
-        <p>MAYEL HOME no venderá datos personales a terceros.</p>
-      </section>
+    <!-- 7. Destinatarios de los datos -->
+    <section id="destinatarios">
+      <h2>7. Destinatarios de los datos</h2>
+      <p>Los datos personales podrán comunicarse, cuando resulte necesario y exista una base jurídica adecuada, a:</p>
+      <ul class="styled-list">
+        <li>Propietarios, compradores y demás partes intervinientes en una operación inmobiliaria.</li>
+        <li>Agencias inmobiliarias y profesionales colaboradores.</li>
+        <li>Notarías y registros públicos.</li>
+        <li>Abogados, asesores fiscales, gestorías y otros profesionales intervinientes.</li>
+        <li>Entidades financieras, aseguradoras y proveedores de garantías, cuando resulte necesario para la operación.</li>
+        <li>Portales inmobiliarios y plataformas publicitarias, exclusivamente respecto a la información necesaria para la promoción del inmueble.</li>
+        <li>Administraciones públicas, organismos supervisores, autoridades judiciales y autoridades competentes, cuando exista una obligación legal.</li>
+      </ul>
+      <p>Asimismo, determinados proveedores tecnológicos, de alojamiento web, correo electrónico, almacenamiento documental, gestión informática y otros servicios podrán acceder a datos personales en el ejercicio de sus funciones.</p>
+      <p>Cuando dichos proveedores actúen como encargados del tratamiento, su intervención deberá estar sujeta a las obligaciones y garantías establecidas por el artículo 28 del RGPD.</p>
+      <p>Las comunicaciones de datos se limitarán a la información necesaria para cada finalidad.</p>
+      <p>MAYEL HOME no venderá datos personales a terceros.</p>
+    </section>
 
-      <section id="transferencias">
-        <h2>8. Transferencias internacionales de datos</h2>
-        <p>Para el desarrollo de su actividad profesional, MAYEL HOME utiliza o tiene previsto utilizar los siguientes servicios tecnológicos:</p>
-        <ul>
+    <!-- 8. Transferencias internacionales de datos -->
+    <section id="transferencias">
+      <h2>8. Transferencias internacionales de datos</h2>
+      <p>Para el desarrollo de su actividad profesional, MAYEL HOME utiliza o tiene previsto utilizar los siguientes servicios tecnológicos:</p>
+      <div class="lavender-box">
+        <ul class="styled-list">
           <li>Microsoft (Hotmail/Outlook): gestión del correo electrónico.</li>
           <li>Google Drive: almacenamiento y gestión de documentación.</li>
           <li>WhatsApp: comunicación con clientes y colaboradores.</li>
@@ -299,23 +406,26 @@
           <li>Idealista y Fotocasa: publicidad y comercialización de inmuebles.</li>
           <li>GitHub Pages: alojamiento web y publicación de visitas virtuales.</li>
         </ul>
-        <p>La utilización de estos servicios puede implicar el tratamiento de datos personales fuera del Espacio Económico Europeo (EEE), especialmente en Estados Unidos y otros países en los que operen dichos proveedores.</p>
-        <p>Las transferencias internacionales de datos deberán ajustarse a los requisitos establecidos en el capítulo V del Reglamento General de Protección de Datos (RGPD), mediante los mecanismos legalmente aplicables, entre ellos:</p>
-        <ul>
-          <li>Decisiones de adecuación adoptadas por la Comisión Europea.</li>
-          <li>Marco de Privacidad de Datos entre la Unión Europea y Estados Unidos (Data Privacy Framework), cuando el destinatario esté debidamente certificado y el tratamiento esté cubierto por dicha certificación.</li>
-          <li>Cláusulas contractuales tipo aprobadas por la Comisión Europea y, cuando proceda, medidas complementarias de protección.</li>
-        </ul>
-        <p>Determinados proveedores y plataformas podrán actuar como responsables independientes del tratamiento, conforme a sus propias políticas de privacidad.</p>
-        <p>Las personas interesadas podrán solicitar información adicional sobre los destinatarios, países de destino y garantías aplicables a las transferencias internacionales, así como una copia de dichas garantías cuando corresponda, mediante comunicación al correo electrónico de la responsable del tratamiento: <a href="mailto:yoly_smp@hotmail.com">yoly_smp@hotmail.com</a>.</p>
-        <p>MAYEL HOME revisará las condiciones y garantías de los servicios tecnológicos utilizados y actualizará la presente política cuando se produzcan cambios relevantes en los proveedores o tratamientos realizados.</p>
-      </section>
+      </div>
+      <p>La utilización de estos servicios puede implicar el tratamiento de datos personales fuera del Espacio Económico Europeo (EEE), especialmente en Estados Unidos y otros países en los que operen dichos proveedores.</p>
+      <p>Las transferencias internacionales de datos deberán ajustarse a los requisitos establecidos en el capítulo V del Reglamento General de Protección de Datos (RGPD), mediante los mecanismos legalmente aplicables, entre ellos:</p>
+      <ul class="styled-list">
+        <li>Decisiones de adecuación adoptadas por la Comisión Europea.</li>
+        <li>Marco de Privacidad de Datos entre la Unión Europea y Estados Unidos (Data Privacy Framework), cuando el destinatario esté debidamente certificado y el tratamiento esté cubierto por dicha certificación.</li>
+        <li>Cláusulas contractuales tipo aprobadas por la Comisión Europea y, cuando proceda, medidas complementarias de protección.</li>
+      </ul>
+      <p>Determinados proveedores y plataformas podrán actuar como responsables independientes del tratamiento, conforme a sus propias políticas de privacidad.</p>
+      <p>Las personas interesadas podrán solicitar información adicional sobre los destinatarios, países de destino y garantías aplicables a las transferencias internacionales, así como una copia de dichas garantías cuando corresponda, mediante comunicación al correo electrónico de la responsable del tratamiento: <a href="mailto:yoly_smp@hotmail.com">yoly_smp@hotmail.com</a>.</p>
+      <p>MAYEL HOME revisará las condiciones y garantías de los servicios tecnológicos utilizados y actualizará la presente política cuando se produzcan cambios relevantes en los proveedores o tratamientos realizados.</p>
+    </section>
 
-      <section id="conservacion">
-        <h2>9. Plazos de conservación</h2>
-        <p>Los datos personales se conservarán durante el tiempo necesario para cumplir las finalidades para las que fueron recabados.</p>
-        <p>En particular:</p>
-        <ul>
+    <!-- 9. Plazos de conservación -->
+    <section id="conservacion">
+      <h2>9. Plazos de conservación</h2>
+      <p>Los datos personales se conservarán durante el tiempo necesario para cumplir las finalidades para las que fueron recabados.</p>
+      <p>En particular:</p>
+      <div class="lavender-box">
+        <ul class="styled-list">
           <li>Consultas y solicitudes de información: durante el tiempo necesario para atenderlas y realizar el seguimiento solicitado por el interesado.</li>
           <li>Demandas de búsqueda de inmuebles: mientras permanezca activa la solicitud o hasta que el interesado comunique que desea finalizarla.</li>
           <li>Encargos de intermediación inmobiliaria: durante la vigencia del encargo y posteriormente durante los plazos de prescripción de las responsabilidades derivadas del mismo.</li>
@@ -324,104 +434,109 @@
           <li>Prevención del blanqueo de capitales: la documentación exigida por la normativa se conservará durante diez años desde la terminación de la relación de negocios o la ejecución de la operación, con las restricciones de acceso legalmente previstas a partir del quinto año.</li>
           <li>Comunicaciones comerciales: mientras subsista la base jurídica que legitime su envío y hasta que el interesado retire su consentimiento o ejerza su derecho de oposición, cuando proceda.</li>
         </ul>
-        <p>Una vez finalizados los plazos de utilización activa, los datos se suprimirán o permanecerán debidamente bloqueados cuando sea necesario atender posibles responsabilidades legales.</p>
-        <p>Transcurridos los plazos correspondientes, se procederá a su eliminación.</p>
-      </section>
+      </div>
+      <p>Una vez finalizados los plazos de utilización activa, los datos se suprimirán o permanecerán debidamente bloqueados cuando sea necesario atender posibles responsabilidades legales.</p>
+      <p>Transcurridos los plazos correspondientes, se procederá a su eliminación.</p>
+    </section>
 
-      <section id="derechos">
-        <h2>10. Derechos de las personas interesadas</h2>
-        <p>Las personas interesadas podrán ejercer los siguientes derechos, en los términos establecidos por la normativa vigente:</p>
-        <ul>
-          <li>Acceso: conocer si se están tratando sus datos personales y obtener información sobre dicho tratamiento.</li>
-          <li>Rectificación: solicitar la corrección de datos inexactos o incompletos.</li>
-          <li>Supresión: solicitar la eliminación de sus datos cuando concurran las circunstancias legalmente previstas.</li>
-          <li>Oposición: oponerse al tratamiento de sus datos en los supuestos establecidos legalmente, incluido el tratamiento con fines de publicidad directa.</li>
-          <li>Limitación: solicitar la restricción del tratamiento en determinadas circunstancias.</li>
-          <li>Portabilidad: recibir determinados datos personales en un formato estructurado y transmitirlos a otro responsable, cuando proceda.</li>
-          <li>Retirada del consentimiento: retirar en cualquier momento el consentimiento previamente otorgado, sin afectar a la licitud del tratamiento realizado con anterioridad.</li>
-        </ul>
-        <div class="info-box">
-          <p style="margin-bottom: 0.4rem;">Estos derechos podrán ejercerse mediante comunicación dirigida a:</p>
-          <ul>
-            <li>Correo electrónico: <a href="mailto:yoly_smp@hotmail.com">yoly_smp@hotmail.com</a>.</li>
-            <li>Dirección postal: Carrer Sa Bassa, 35, 07141 Marratxí, Illes Balears, España.</li>
-          </ul>
-        </div>
-        <p>La solicitud deberá permitir identificar a la persona interesada e indicar el derecho que desea ejercer. Cuando existan dudas razonables sobre su identidad, podrá solicitarse información adicional para verificarla.</p>
-        <p>Las solicitudes serán atendidas, con carácter general, en el plazo máximo de un mes desde su recepción, sin perjuicio de las ampliaciones legalmente previstas.</p>
-        <p>Asimismo, las personas interesadas tienen derecho a presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD):</p>
-        <p><a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">https://www.aepd.es</a></p>
-      </section>
+    <!-- 10. Derechos de las personas interesadas -->
+    <section id="derechos">
+      <h2>10. Derechos de las personas interesadas</h2>
+      <p>Las personas interesadas podrán ejercer los siguientes derechos, en los términos establecidos por la normativa vigente:</p>
+      <ul class="styled-list">
+        <li>Acceso: conocer si se están tratando sus datos personales y obtener información sobre dicho tratamiento.</li>
+        <li>Rectificación: solicitar la corrección de datos inexactos o incompletos.</li>
+        <li>Supresión: solicitar la eliminación de sus datos cuando concurran las circunstancias legalmente previstas.</li>
+        <li>Oposición: oponerse al tratamiento de sus datos en los supuestos establecidos legalmente, incluido el tratamiento con fines de publicidad directa.</li>
+        <li>Limitación: solicitar la restricción del tratamiento en determinadas circunstancias.</li>
+        <li>Portabilidad: recibir determinados datos personales en un formato estructurado y transmitirlos a otro responsable, cuando proceda.</li>
+        <li>Retirada del consentimiento: retirar en cualquier momento el consentimiento previamente otorgado, sin afectar a la licitud del tratamiento realizado con anterioridad.</li>
+      </ul>
+      <div class="lavender-box">
+        <p>Estos derechos podrán ejercerse mediante comunicación dirigida a:</p>
+        <p><strong>Correo electrónico:</strong> <a href="mailto:yoly_smp@hotmail.com">yoly_smp@hotmail.com</a>.</p>
+        <p><strong>Dirección postal:</strong> Carrer Sa Bassa, 35, 07141 Marratxí, Illes Balears, España.</p>
+      </div>
+      <p>La solicitud deberá permitir identificar a la persona interesada e indicar el derecho que desea ejercer. Cuando existan dudas razonables sobre su identidad, podrá solicitarse información adicional para verificarla.</p>
+      <p>Las solicitudes serán atendidas, con carácter general, en el plazo máximo de un mes desde su recepción, sin perjuicio de las ampliaciones legalmente previstas.</p>
+      <p>Asimismo, las personas interesadas tienen derecho a presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD):<br />
+      <a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">https://www.aepd.es</a></p>
+    </section>
 
-      <section id="decisiones-automatizadas">
-        <h2>11. Decisiones automatizadas y elaboración de perfiles</h2>
-        <p>MAYEL HOME no adopta decisiones basadas exclusivamente en tratamientos automatizados que produzcan efectos jurídicos o afecten significativamente a las personas interesadas.</p>
-        <p>La utilización de preferencias inmobiliarias, como presupuesto, ubicación o características de los inmuebles, tiene por finalidad facilitar la búsqueda y selección de propiedades adecuadas a las necesidades comunicadas por el interesado.</p>
-      </section>
+    <!-- 11. Decisiones automatizadas y elaboración de perfiles -->
+    <section id="decisiones-automatizadas">
+      <h2>11. Decisiones automatizadas y elaboración de perfiles</h2>
+      <p>MAYEL HOME no adopta decisiones basadas exclusivamente en tratamientos automatizados que produzcan efectos jurídicos o afecten significativamente a las personas interesadas.</p>
+      <p>La utilización de preferencias inmobiliarias, como presupuesto, ubicación o características de los inmuebles, tiene por finalidad facilitar la búsqueda y selección de propiedades adecuadas a las necesidades comunicadas por el interesado.</p>
+    </section>
 
-      <section id="seguridad">
-        <h2>12. Seguridad y confidencialidad</h2>
-        <p>MAYEL HOME se compromete a aplicar medidas técnicas y organizativas apropiadas para proteger los datos personales frente a su pérdida, alteración, destrucción, acceso no autorizado o utilización indebida.</p>
-        <p>Las personas y profesionales autorizados para acceder a los datos deberán respetar las obligaciones de confidencialidad y utilizar la información exclusivamente para las finalidades autorizadas.</p>
-        <p>Las medidas de seguridad se revisarán y adaptarán atendiendo a la naturaleza de los datos tratados, los riesgos existentes y la evolución de los medios tecnológicos utilizados.</p>
-      </section>
+    <!-- 12. Seguridad y confidencialidad -->
+    <section id="seguridad">
+      <h2>12. Seguridad y confidencialidad</h2>
+      <p>MAYEL HOME se compromete a aplicar medidas técnicas y organizativas apropiadas para proteger los datos personales frente a su pérdida, alteración, destrucción, acceso no autorizado o utilización indebida.</p>
+      <p>Las personas y profesionales autorizados para acceder a los datos deberán respetar las obligaciones de confidencialidad y utilizar la información exclusivamente para las finalidades autorizadas.</p>
+      <p>Las medidas de seguridad se revisarán y adaptarán atendiendo a la naturaleza de los datos tratados, los riesgos existentes y la evolución de los medios tecnológicos utilizados.</p>
+    </section>
 
-      <section id="canales-comunicacion">
-        <h2>13. Correo electrónico, mensajería y redes sociales</h2>
-        <p>MAYEL HOME podrá utilizar el correo electrónico, aplicaciones de mensajería instantánea, llamadas telefónicas, portales inmobiliarios y redes sociales para atender consultas y gestionar las relaciones profesionales y contractuales.</p>
-        <p>El tratamiento de los datos obtenidos a través de estos canales estará sujeto a la presente Política de Privacidad.</p>
-        <p>Los proveedores de dichas plataformas podrán tratar determinados datos como responsables independientes, conforme a sus propias políticas de privacidad.</p>
-      </section>
+    <!-- 13. Correo electrónico, mensajería y redes sociales -->
+    <section id="comunicaciones">
+      <h2>13. Correo electrónico, mensajería y redes sociales</h2>
+      <p>MAYEL HOME podrá utilizar el correo electrónico, aplicaciones de mensajería instantánea, llamadas telefónicas, portales inmobiliarios y redes sociales para atender consultas y gestionar las relaciones profesionales y contractuales.</p>
+      <p>El tratamiento de los datos obtenidos a través de estos canales estará sujeto a la presente Política de Privacidad.</p>
+      <p>Los proveedores de dichas plataformas podrán tratar determinados datos como responsables independientes, conforme a sus propias políticas de privacidad.</p>
+    </section>
 
-      <section id="audiovisual">
-        <h2>14. Fotografías, vídeos y visitas virtuales</h2>
-        <p>En el desarrollo de su actividad, MAYEL HOME podrá realizar fotografías, vídeos, planos y visitas virtuales de los inmuebles cuya comercialización le haya sido encomendada.</p>
-        <p>Se evitará la difusión innecesaria de documentos personales, fotografías familiares, imágenes identificables de personas y cualquier otro elemento que pueda afectar a la privacidad de propietarios, ocupantes o terceros.</p>
-        <p>Cuando la publicación de imágenes personales requiera una autorización específica, esta se solicitará previamente.</p>
-        <p>Las visitas virtuales y demás contenidos destinados a su difusión pública podrán alojarse en GitHub Pages u otras plataformas adecuadas para esta finalidad.</p>
-      </section>
+    <!-- 14. Fotografías, vídeos y visitas virtuales -->
+    <section id="material-audiovisual">
+      <h2>14. Fotografías, vídeos y visitas virtuales</h2>
+      <p>En el desarrollo de su actividad, MAYEL HOME podrá realizar fotografías, vídeos, planos y visitas virtuales de los inmuebles cuya comercialización le haya sido encomendada.</p>
+      <p>Se evitará la difusión innecesaria de documentos personales, fotografías familiares, imágenes identificables de personas y cualquier otro elemento que pueda afectar a la privacidad de propietarios, ocupantes o terceros.</p>
+      <p>Cuando la publicación de imágenes personales requiera una autorización específica, esta se solicitará previamente.</p>
+      <p>Las visitas virtuales y demás contenidos destinados a su difusión pública podrán alojarse en GitHub Pages u otras plataformas adecuadas para esta finalidad.</p>
+    </section>
 
-      <section id="navegacion-cookies">
-        <h2>15. Navegación web y cookies</h2>
-        <p>La página web de MAYEL HOME y las visitas virtuales de los inmuebles se alojan mediante el servicio GitHub Pages, proporcionado por GitHub, Inc.</p>
-        <p>Durante la navegación, el proveedor de alojamiento puede recopilar determinados datos técnicos, tales como:</p>
-        <ul>
-          <li>Dirección IP del visitante.</li>
-          <li>Fecha y hora de acceso.</li>
-          <li>Tipo de navegador y dispositivo utilizado.</li>
-          <li>Información técnica sobre las solicitudes de acceso y navegación.</li>
-        </ul>
-        <p>Estos datos pueden tratarse para garantizar el funcionamiento, la disponibilidad, la seguridad y la integridad del servicio de alojamiento, así como para prevenir accesos indebidos y otras incidencias técnicas.</p>
-        <p>La base jurídica del tratamiento, cuando corresponda a MAYEL HOME, es el interés legítimo en garantizar el funcionamiento y la seguridad de sus servicios web, conforme al artículo 6.1.f del RGPD.</p>
-        <p>Los datos técnicos gestionados por GitHub se conservarán conforme a los criterios y plazos establecidos en su política de privacidad, atendiendo a las finalidades del tratamiento y las obligaciones legales aplicables.</p>
-        <p>MAYEL HOME no utiliza estos datos para identificar personalmente a los visitantes ni para elaborar perfiles comerciales.</p>
-        <p>Puede consultar información adicional sobre el tratamiento de datos realizado por el proveedor de alojamiento en la política de privacidad de GitHub:</p>
-        <p><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement</a></p>
-        <p>En su configuración inicial, MAYEL HOME no incorpora herramientas propias de análisis de audiencia, cookies publicitarias ni tecnologías de seguimiento comercial.</p>
-        <p>En caso de incorporarse posteriormente cookies o tecnologías similares que no sean estrictamente necesarias para el funcionamiento del sitio web, se facilitará la información correspondiente y se solicitará el consentimiento previo de los usuarios cuando resulte legalmente exigible.</p>
-        <p>Los enlaces a páginas web de terceros estarán sujetos a las condiciones y políticas de privacidad de dichos sitios.</p>
-      </section>
+    <!-- 15. Navegación web y cookies -->
+    <section id="cookies">
+      <h2>15. Navegación web y cookies</h2>
+      <p>La página web de MAYEL HOME y las visitas virtuales de los inmuebles se alojan mediante el servicio GitHub Pages, proporcionado por GitHub, Inc.</p>
+      <p>Durante la navegación, el proveedor de alojamiento puede recopilar determinados datos técnicos, tales como:</p>
+      <ul class="styled-list">
+        <li>Dirección IP del visitante.</li>
+        <li>Fecha y hora de acceso.</li>
+        <li>Tipo de navegador y dispositivo utilizado.</li>
+        <li>Información técnica sobre las solicitudes de acceso y navegación.</li>
+      </ul>
+      <p>Estos datos pueden tratarse para garantizar el funcionamiento, la disponibilidad, la seguridad y la integridad del servicio de alojamiento, así como para prevenir accesos indebidos y otras incidencias técnicas.</p>
+      <p><span class="base-juridica">La base jurídica del tratamiento, cuando corresponda a MAYEL HOME, es el interés legítimo en garantizar el funcionamiento y la seguridad de sus servicios web, conforme al artículo 6.1.f del RGPD.</span></p>
+      <p>Los datos técnicos gestionados por GitHub se conservarán conforme a los criterios y plazos establecidos en su política de privacidad, atendiendo a las finalidades del tratamiento y las obligaciones legales aplicables.</p>
+      <p>MAYEL HOME no utiliza estos datos para identificar personalmente a los visitantes ni para elaborar perfiles comerciales.</p>
+      <p>Puede consultar información adicional sobre el tratamiento de datos realizado por el proveedor de alojamiento en la política de privacidad de GitHub:<br />
+      <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener noreferrer">https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement</a></p>
+      <p>En su configuración inicial, MAYEL HOME no incorpora herramientas propias de análisis de audiencia, cookies publicitarias ni tecnologías de seguimiento comercial.</p>
+      <p>En caso de incorporarse posteriormente cookies o tecnologías similares que no sean estrictamente necesarias para el funcionamiento del sitio web, se facilitará la información correspondiente y se solicitará el consentimiento previo de los usuarios cuando resulte legalmente exigible.</p>
+      <p>Los enlaces a páginas web de terceros estarán sujetos a las condiciones y políticas de privacidad de dichos sitios.</p>
+    </section>
 
-      <section id="exactitud">
-        <h2>16. Exactitud y actualización de los datos</h2>
-        <p>Las personas que faciliten datos personales a MAYEL HOME deberán procurar que la información proporcionada sea veraz, exacta y actualizada.</p>
-        <p>Asimismo, podrán comunicar cualquier modificación de sus datos a través de los canales de contacto indicados en la presente Política de Privacidad.</p>
-      </section>
+    <!-- 16. Exactitud y actualización de los datos -->
+    <section id="exactitud">
+      <h2>16. Exactitud y actualización de los datos</h2>
+      <p>Las personas que faciliten datos personales a MAYEL HOME deberán procurar que la información proporcionada sea veraz, exacta y actualizada.</p>
+      <p>Asimismo, podrán comunicar cualquier modificación de sus datos a través de los canales de contacto indicados en la presente Política de Privacidad.</p>
+    </section>
 
-      <section id="modificaciones">
-        <h2>17. Modificaciones de la Política de Privacidad</h2>
-        <p>MAYEL HOME podrá actualizar la presente Política de Privacidad para adaptarla a modificaciones normativas, cambios en los servicios prestados o nuevas necesidades derivadas del tratamiento de datos personales.</p>
-        <p>La versión vigente estará disponible en esta página web.</p>
-        <p>Cuando las modificaciones afecten de manera relevante al tratamiento de datos personales, se informará a las personas interesadas en los términos exigidos por la normativa aplicable.</p>
-      </section>
-    </main>
+    <!-- 17. Modificaciones de la Política de Privacidad -->
+    <section id="modificaciones">
+      <h2>17. Modificaciones de la Política de Privacidad</h2>
+      <p>MAYEL HOME podrá actualizar la presente Política de Privacidad para adaptarla a modificaciones normativas, cambios en los servicios prestados o nuevas necesidades derivadas del tratamiento de datos personales.</p>
+      <p>La versión vigente estará disponible en esta página web.</p>
+      <p>Cuando las modificaciones afecten de manera relevante al tratamiento de datos personales, se informará a las personas interesadas en los términos exigidos por la normativa aplicable.</p>
+    </section>
 
-    <footer>
-      <p class="brand-footer">MAYEL HOME — Real Estate · Mallorca</p>
-      <p>Versión: 1.0</p>
-      <p>Fecha de actualización: 27 de noviembre de 2026.</p>
-      <p>© 2026 MAYEL HOME.</p>
+    <footer class="doc-footer">
+      <div><strong>MAYEL HOME</strong> — Real Estate · Mallorca</div>
+      <div>Versión: 1.0 &nbsp;|&nbsp; Fecha de actualización: 27 de noviembre de 2026. &nbsp;|&nbsp; © 2026 MAYEL HOME.</div>
     </footer>
-  </div>
+  </main>
+
 </body>
 </html>
